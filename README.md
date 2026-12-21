@@ -1,8 +1,9 @@
 # 👋 Hi, I'm Vincent
 
-💻 I’m a frontend developer building practical web apps  
-📊 Currently working on an Expense Tracker with M-Pesa parsing  
-🚀 Learning JavaScript and improving my UI/UX skills  
+I’m a frontend developer building practical web apps.  
+Learning JavaScript and improving my UI/UX skills.  
+Currently learning backend and polishing frontend skills.
+
 
 ---
 
@@ -10,6 +11,10 @@
 - HTML
 - CSS
 - JavaScript
+- C++
+- C
+- Visual Basic
+- Python
 
 ---
 
